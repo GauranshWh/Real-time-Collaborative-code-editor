@@ -7,5 +7,6 @@ export default defineConfig({
   server: {
     host: true, // Listen on all network interfaces
     port: 5173, // You can specify the port you want to use
+    allowedHosts: true, // Add this line right here!
   },
 })
